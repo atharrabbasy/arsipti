@@ -198,11 +198,9 @@ public class MenuUtama {
             System.out.println(baris);
         }
         try {
-            Path lokasiFile = Path.of("prolog", "fakta_arsip.pl");
-            Files.write(lokasiFile, fakta, StandardCharsets.UTF_8);
-
+            Files.write(Path.of("prolog", "fakta_arsip.pl"), fakta, StandardCharsets.UTF_8);
             System.out.println();
-            System.out.println("Fakta berhasil disimpan ke prolog/fakta_arsip.pl.");
+            System.out.println("Fakta juga disimpan ke file fakta_arsip.pl.");
         } catch (IOException e) {
             System.out.println("Fakta tidak dapat disimpan ke file: " + e.getMessage());
         }
