@@ -18,7 +18,6 @@ dokumen_matkul(d06, pbo).
 dokumen_matkul(d07, pbo).
 dokumen_matkul(d08, struktur_data).
 dokumen_matkul(d09, basis_data).
-dokumen_matkul(d10, dasar_pemrograman).
 
 % kategori_dokumen/2
 Kategori_dokumen(d01, modul).
@@ -30,7 +29,6 @@ Kategori_dokumen(d06, ppt).
 Kategori_dokumen(d07, modul).
 Kategori_dokumen(d08, ppt).
 Kategori_dokumen(d09, modul).
-Kategori_dokumen(d10, modul).
 
 % disetujui/1 (hanya dokumen berstatus DISETUJUI)
 disetujui(d01).
@@ -42,11 +40,9 @@ disetujui(d06).
 disetujui(d07).
 disetujui(d08).
 disetujui(d09).
-disetujui(d10).
 
 % sedang_ambil/2
 sedang_ambil(m001, pbo).
 sedang_ambil(m002, dasar_pemrograman).
 
 % pernah_unduh/2
-pernah_unduh(m001, d10).
