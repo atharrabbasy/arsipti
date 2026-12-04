@@ -12,11 +12,7 @@
 
 ## 1. Deskripsi singkat
 
-<<<<<<< HEAD
 ArsipTI adalah aplikasi arsip digital untuk menyimpan dan mencari materi pembelajaran (modul, PPT, soal ujian, dan referensi tugas akhir) dari tahun-tahun sebelumnya di lingkup Teknik Informatika. Mahasiswa, termasuk mahasiswa baru, dapat mencari dokumen dengan kata kunci, dan sistem juga menyarankan dokumen yang relevan berdasarkan mata kuliah yang sedang diambil beserta prasyaratnya.
-=======
-ArsipTI adalah aplikasi arsip digital untuk menyimpan dan mencari materi pembelajaran (modul, PPT, soal ujian, dan referensi tugas akhir) dari tahun-tahun sebelumnya di lingkup Teknik Informatika. Mahasiswa, termasuk mahasiswa baru, dapat mencari dokumen dengan kata kunci, dan sistem juga **menyarankan dokumen** yang relevan berdasarkan mata kuliah yang sedang diambil beserta prasyaratnya.
->>>>>>> 0b8dc871ec791c08ba3589e2beb100adcfa161ef
 
 Aplikasi terdiri dari dua bagian yang dijalankan terpisah:
 
@@ -25,11 +21,7 @@ Aplikasi terdiri dari dua bagian yang dijalankan terpisah:
 | **Java** | mengelola data dan aturan: unggah dokumen, moderasi, pencarian, unduh, statistik |
 | **Prolog** | menalar dari fakta: saran dokumen, rantai prasyarat, mata kuliah tanpa arsip |
 
-<<<<<<< HEAD
 Aplikasi hanya mengelola informasi dokumen. File aslinya tidak diunggah atau disimpan.
-=======
-Aplikasi hanya mengelola **metadata** dokumen. File aslinya tidak diunggah atau disimpan.
->>>>>>> 0b8dc871ec791c08ba3589e2beb100adcfa161ef
 
 ## 2. Fitur
 
@@ -84,7 +76,6 @@ javac -d out src\arsipti\*.java
 java -cp out arsipti.MenuUtama
 ```
 
-<<<<<<< HEAD
 **Menjalankan pengujian Java:**
 
 ```
@@ -92,8 +83,7 @@ java -cp out arsipti.PengujianArsip
 ```
 
 Hasil yang diharapkan: `Hasil: 19 lulus, 0 gagal.`
-=======
->>>>>>> 0b8dc871ec791c08ba3589e2beb100adcfa161ef
+
 Pada menu utama, pilih 5. Muat data contoh untuk memasukkan data awal. Setelah itu, gunakan menu unggah, moderasi, pencarian/pengunduhan, atau statistik. Data contoh menyediakan pengguna:
 - m001 – Dina (mahasiswa)
 - m002 – Eko (mahasiswa)
