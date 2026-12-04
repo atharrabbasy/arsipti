@@ -18,11 +18,11 @@ java -cp out arsipti.PengujianArsip
 ```
 
 | No. | Pengujian | Skenario dan hasil yang diharapkan | Hasil aktual |
-| --- | --- | | --- |
-| 1 | Unggah dokumen valid | Dokumen valid berhasil diunggah, memperoleh ID ototmatis `d01`, berstatus `MENUNGGU` , dan jumlah dokuemn menjadi 1. | Lulus |
-| 2 | Penolakan dokumen duplikat | Dokumen dengan judul, mata kuliah, dan tahun yang sama ditolak meskipun beda huruf besar-kecil/spasi; jumlah dokumen tetap 1 dan ID berikutnya tetap `d02` | Lulus |
-| 3 | Hak akses moderasi | Mahasiswa tidak dapat moderasi; admin dapat menyetujui dokumen; moderasi ulang terhadap dokumen yang sudah diproses ditolak. | Lulus | 
-| 4 | Pencarian dokumen | Dokumen berstatus `MENUNGGU` tidak muncul, diurutkan dari tahun terbaru, dan filter kategori bekerja. | Lulus |
+|---|---|---|---|
+| 1 | Unggah dokumen valid | Dokumen valid berhasil diunggah, memperoleh ID otomatis `d01`, berstatus `MENUNGGU`, dan jumlah dokumen menjadi 1. | Lulus |
+| 2 | Penolakan dokumen duplikat | Dokumen dengan judul, mata kuliah, dan tahun yang sama ditolak meskipun perbedaan huruf besar-kecil/spasi; jumlah dokumen tetap 1 dan ID berikutnya tetap `d02`. | Lulus |
+| 3 | Hak akses moderasi | Mahasiswa tidak dapat memoderasi; admin dapat menyetujui dokumen; moderasi ulang terhadap dokumen yang sudah diproses ditolak. | Lulus |
+| 4 | Pencarian dokumen | Dokumen berstatus `MENUNGGU` tidak muncul; setelah disetujui, dokumen muncul, diurutkan dari tahun terbaru, dan filter kategori bekerja. | Lulus |
 | 5 | Pengunduhan dokumen | Dokumen yang belum disetujui tidak dapat diunduh; setelah disetujui, jumlah unduhan bertambah dan riwayat pengguna tercatat. | Lulus |
 
 ### Ringkasan hasil Java
@@ -30,8 +30,8 @@ java -cp out arsipti.PengujianArsip
 Uji 1: unggah dokumen valid                         LULUS
 Uji 2: dokumen duplikat ditolak                     LULUS
 Uji 3: hanya admin yang boleh memoderasi            LULUS
-Uji 4: pencarian hanya dokumen disetujui             LULUS
-Uji 5: unduh hanya dokumen yang disetujui            LULUS
+Uji 4: pencarian hanya dokumen disetujui            LULUS
+Uji 5: unduh hanya dokumen yang disetujui           LULUS
 
 Hasil: 19 lulus, 0 gagal.
 ```
