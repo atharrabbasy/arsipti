@@ -60,7 +60,7 @@ ArsipTI/
 
 ## 5. Menjalankan program Java
 
-Semua perintah dijalankan dari folder utama proyek (`M13_KelompokXX_ArsipTI`).
+Semua perintah dijalankan dari folder utama proyek (`M13_Kelompok2_ArsipTI`).
 
 **Kompilasi:**
 
