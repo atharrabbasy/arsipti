@@ -39,7 +39,7 @@ Aplikasi hanya mengelola informasi dokumen. File aslinya tidak diunggah atau dis
 ```
 ArsipTI/
 ├── README.md
-├── DOKUMENTASI_PENGUJIAN.md
+├── HASIL_PENGUJIAN.md
 ├── src/
 │   └── arsipti/
 │       ├── Arsip.java
